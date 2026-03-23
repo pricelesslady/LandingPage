@@ -1,221 +1,221 @@
-    *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    }
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
 
 
 
-    body{
-    font-family: "Bai Jamjuree",sans-serif;
-    width: 1440;
-    }
-    /*Header styling*/
-    header{
-    background-image: url(./images/bg-header-desktop.png);
-    padding: 100px ;
-    text-align: center;
-    background-size: cover;
-    img{
-    width: 80px;
-    }
+        body{
+        font-family: "Bai Jamjuree",sans-serif;
+        width: 1440;
+        }
+        /*Header styling*/
+        header{
+        background-image: url(./images/bg-header-desktop.png);
+        padding: 100px ;
+        text-align: center;
+        background-size: cover;
+        img{
+        width: 80px;
+        }
 
-    }
+        }
 
-    /*history*/
+        /*history*/
 
-    .history{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    align-items: center;
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 150px;
-    h2{
-    font-size: 20px;
-    color:  hsl(210, 10%, 33%);
-    }
+        .history{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 150px;
+        h2{
+        font-size: 20px;
+        color:  hsl(210, 10%, 33%);
+        }
 
-    p{
-    font-size: 16px;
-    color:  hsl(210, 10%, 33%);
-    }
+        p{
+        font-size: 16px;
+        color:  hsl(210, 10%, 33%);
+        }
 
-    div{
-    display: flex;
-    gap: 20px;
-    }
+        div{
+        display: flex;
+        gap: 20px;
+        }
 
 
 
-    } 
+        } 
 
-    .ios{
-    text-decoration: none;
-    color: white;
-    background-color: hsl(171, 66%, 44%);
-    padding: 10px 20px;
-    border-radius: 16px;
-    }
+        .ios{
+        text-decoration: none;
+        color: white;
+        background-color: hsl(171, 66%, 44%);
+        padding: 10px 20px;
+        border-radius: 16px;
+        }
 
-    .mac{
-    text-decoration: none;
-    color: white;
-    background-color: hsl(233, 100%, 69%);
-    padding: 10px 20px;
-    border-radius: 16px;
-    }
+        .mac{
+        text-decoration: none;
+        color: white;
+        background-color: hsl(233, 100%, 69%);
+        padding: 10px 20px;
+        border-radius: 16px;
+        }
 
-    .snippet{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    gap: 20px;
-    margin-bottom: 100px;
+        .snippet{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 100px;
 
-    h2{
-    font-size: 30px;
-    color:  hsl(210, 10%, 33%);
-    }
+        h2{
+        font-size: 30px;
+        color:  hsl(210, 10%, 33%);
+        }
 
-    p{
-    font-size: 16px;
-    color:  hsl(210, 10%, 33%);
-    line-height: 1.5;
-    }
-    }
+        p{
+        font-size: 16px;
+        color:  hsl(210, 10%, 33%);
+        line-height: 1.5;
+        }
+        }
 
-    .snippet_div{
-    display: flex;
-    gap: 100px;
-    margin-top: 30px;
-    align-items: center;
-    }
+        .snippet_div{
+        display: flex;
+        gap: 100px;
+        margin-top: 30px;
+        align-items: center;
+        }
 
-    .snippet_div_text{
-    text-align: start;
+        .snippet_div_text{
+        text-align: start;
 
-    div{
-    margin: 40px 0;
-    }
+        div{
+        margin: 40px 0;
+        }
 
-    h3{
-    font-size: 16px;
-    color:  hsl(210, 10%, 33%);
-    }
+        h3{
+        font-size: 16px;
+        color:  hsl(210, 10%, 33%);
+        }
 
-    p{
-    font-size: 13px;
-    color:  hsl(210, 10%, 33%);
-    }
-    }
+        p{
+        font-size: 13px;
+        color:  hsl(210, 10%, 33%);
+        }
+        }
 
-    /*Clipboard*/
-    .clipboard{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    gap: 20px;
+        /*Clipboard*/
+        .clipboard{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        gap: 20px;
 
-    h2{
-    font-size: 25px;
-    color:  hsl(210, 10%, 33%);
-    }
+        h2{
+        font-size: 25px;
+        color:  hsl(210, 10%, 33%);
+        }
 
-    p{
-    font-size: 16px;
-    color:  hsl(210, 10%, 33%);
-    line-height: 1.3;
-    }
-    img{
-    margin-top: 50px;
-    }
+        p{
+        font-size: 16px;
+        color:  hsl(210, 10%, 33%);
+        line-height: 1.3;
+        }
+        img{
+        margin-top: 50px;
+        }
 
-    }
+        }
 
-    .super_change{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    gap: 20px;
-    margin: 150px 0;
-    h2{
-    font-size: 25px;
-    color:  hsl(210, 10%, 33%);
-    }
+        .super_change{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        gap: 20px;
+        margin: 150px 0;
+        h2{
+        font-size: 25px;
+        color:  hsl(210, 10%, 33%);
+        }
 
-    p{
-    font-size: 16px;
-    color:  hsl(210, 10%, 33%);
-    line-height: 1.3;
-    }
-    }
+        p{
+        font-size: 16px;
+        color:  hsl(210, 10%, 33%);
+        line-height: 1.3;
+        }
+        }
 
-    .superchange_div{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    margin-top:30px ;
+        .superchange_div{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+        margin-top:30px ;
 
-    div{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+        div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
 
-    img{
-    width: 30px;
-    }
+        img{
+        width: 30px;
+        }
 
-    h3{
-    color:  hsl(210, 10%, 33%);
-    }
-    p{
-    color:  hsl(210, 10%, 33%);
-    }
-    }
+        h3{
+        color:  hsl(210, 10%, 33%);
+        }
+        p{
+        color:  hsl(210, 10%, 33%);
+        }
+        }
 
-    }
+        }
 
-    .logos{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 70px;
-    margin: 70px 0;
-    }
+        .logos{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 70px;
+        margin: 70px 0;
+        }
 
-    .clipboard_ios{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    text-align: center;
+        .clipboard_ios{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        text-align: center;
 
-    h2{
-    font-size: 20px;
-    color:  hsl(210, 10%, 33%);
+        h2{
+        font-size: 20px;
+        color:  hsl(210, 10%, 33%);
 
-    }
+        }
 
-    p{
-    font-size: 16px;
-    color:  hsl(210, 10%, 33%);
-    margin-bottom: 40px;
-    }
-    }
+        p{
+        font-size: 16px;
+        color:  hsl(210, 10%, 33%);
+        margin-bottom: 40px;
+        }
+        }
 
-    footer{
+        footer{
         display: flex;
         margin-top: 100px;
         justify-content: space-around;
@@ -224,31 +224,163 @@
         background-color: hsl(201, 11%, 66%);
 
         img{
-            width: 50px;
+        width: 50px;
         }
 
         .footer_link{
-            display: grid;
-            grid-template-columns: repeat(3,1fr);
-            gap: 30px;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 30px;
 
-            a{
-                text-decoration: none;
-                color: hsl(210, 10%, 33%);
-                font-weight:500px ;
-            }
-           
+        a{
+        text-decoration: none;
+        color: hsl(210, 10%, 33%);
+        font-weight:500px ;
+        }
+
         }
 
         .icon{
-            display: flex;
-            gap: 30px;
+        display: flex;
+        gap: 30px;
 
-            img{
-                width: 20px;
-            }
+        img{
+        width: 20px;
         }
-    }
+        }
+        }
+
+        /*Responsive design for mobile*/
+        @media screen and (max-width :576px) {
+        body{
+        width: 100%;
+        }
+        .history{
+        width: 70%;
+        margin: 0 auto 100px auto;
+
+        div{
+        display: flex;
+        flex-direction: column;
+        width: 80%;
+        margin-top: 40px;
+
+        }
+        }
+
+        .ios{
+        text-decoration: none;
+        color: white;
+        background-color: hsl(171, 66%, 44%);
+        padding: 15px 26px;
+        border-radius: 24px;
+        font-size:20px ;
+        }
+
+        .mac{
+        text-decoration: none;
+        color: white;
+        background-color: hsl(233, 100%, 69%);
+        padding: 15px 26px;
+        border-radius: 24px;
+        font-size: 20px;
+        }
+        /*Snippet mobile responsive*/
+        .snippet{
+        width: 70%;
+        margin: 0 auto 100px auto;
+        }
+
+        .snippet_div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        img{
+        width: 100%;
+        }
+        }
+
+        .snippet_div_text{
+        text-align: center;
+
+        h3{
+        font-size: 24px;
+
+        }
+
+        p{
+        font-size: 18px;
+        }
+        }
+
+        /*Clipboard */
+        .clipboard{
+        width: 70%;
+        margin: 0 auto 100px auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        img{
+        width: 100%;
+        }
+        }
+
+        .super_change{
+        width: 70%;
+        margin: 0 auto 100px auto;
+        margin-top: 100px;
+
+        .superchange_div{
+        display: flex;
+        flex-direction: column;
+        margin-top: 40px;
+        align-items: center;
+
+        h3{
+        font-size: 24px;
+        }
+
+        p{
+        font-size: 18px;
+        }
+        }
+        }
+
+        .logos{
+        width: 70%;
+        margin: 0 auto 100px auto;
+        display: flex;
+        flex-direction: column;
+        }
+        .clipboard_ios{
+        width: 70%;
+        margin: 0 auto 100px auto;
+
+        div{ 
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        }
+
+        }
+
+        footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        .footer_link{
+        display: flex;
+        flex-direction: column;
+        }
+        }
+        }
 
 
 
